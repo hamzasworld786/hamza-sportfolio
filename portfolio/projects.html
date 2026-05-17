@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Projects — Hamza Tanveer</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <nav class="nav">
+    <a href="index.html" class="nav-logo">HAMZA</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="projects.html" class="active">Projects</a></li>
+    </ul>
+    <div class="nav-toggle" id="navToggle">&#9776;</div>
+  </nav>
+
+  <section class="page-hero">
+    <div class="hero-bg">
+      <span class="blob blob-1"></span>
+      <span class="blob blob-2"></span>
+    </div>
+    <div class="page-hero-content">
+      <p class="hero-tag">What I've Built</p>
+      <h1 class="hero-title">My <em>Projects</em></h1>
+    </div>
+  </section>
+
+  <section class="projects-section">
+
+    <div class="proj-detail-card">
+      <div class="pdc-header">
+        <span class="pdc-icon">☁️</span>
+        <div>
+          <h2>Space Operations Management System</h2>
+          <div class="pdc-tags">
+            <span class="tag">ASP.NET Core</span>
+            <span class="tag">Microservices</span>
+            <span class="tag">Docker</span>
+            <span class="tag">SQL Server</span>
+            <span class="tag">API Gateway</span>
+          </div>
+        </div>
+      </div>
+      <p>A multi-microservice application simulating space operations management. Built with ASP.NET Core, it features an Ocelot API Gateway routing requests to independent services including Mission Service, Astronaut Service, and Launch Service. Each service has its own SQL Server database, containerized via Docker Compose.</p>
+      <ul class="pdc-list">
+        <li>✦ Implemented API Gateway with Ocelot for centralized routing</li>
+        <li>✦ Per-service SQL Server databases with Entity Framework Core</li>
+        <li>✦ Docker Compose for full multi-container orchestration</li>
+        <li>✦ RESTful APIs with full CRUD operations across all services</li>
+      </ul>
+    </div>
+
+    <div class="proj-detail-card">
+      <div class="pdc-header">
+        <span class="pdc-icon">🌐</span>
+        <div>
+          <h2>Personal Portfolio — CPU scheduling simulator</h2>
+          <div class="pdc-tags">
+            <span class="tag">VMWARE</span>
+            <span class="tag">Github</span>
+            <span class="tag">Linux</span>
+            <span class="tag"></span>
+            <span class="tag"></span>
+          </div>
+        </div>
+      </div>
+      <p>An interactive cpu scheduler built in linux operating system with simulation of FCFS, SJF, Round robin and other scheduling algorithms.</p>
+      <ul class="pdc-list">
+        <li>✦ Responsive design </li>
+        <li>✦ CSS animations and smooth scroll interactions</li>
+        <li>✦ Deployed on Github</li>
+      </ul>
+    </div>
+
+    <div class="proj-detail-card">
+      <div class="pdc-header">
+        <span class="pdc-icon">📊</span>
+        <div>
+          <h2>UX &amp; Accessibility Analysis Report</h2>
+          <div class="pdc-tags">
+            <span class="tag">UX Research</span>
+            <span class="tag">Accessibility</span>
+            <span class="tag">Dark Patterns</span>
+            <span class="tag">WCAG</span>
+          </div>
+        </div>
+      </div>
+      <p>A comprehensive UX and accessibility analysis of three Pakistani digital platforms: Bookme.pk, Temu, and YouTube scam tutorial pages. The report documents dark patterns, accessibility violations, and inclusivity concerns, providing actionable recommendations aligned with WCAG 2.1 guidelines.</p>
+      <ul class="pdc-list">
+        <li>✦ Identified 10+ dark patterns across platforms</li>
+        <li>✦ WCAG 2.1 compliance evaluation for each platform</li>
+        <li>✦ Color contrast, screen reader, and keyboard navigation testing</li>
+        <li>✦ Formatted as a professional academic Word document</li>
+      </ul>
+    </div>
+
+  </section>
+
+  <footer class="footer">
+    <p>© 2025 Hamza Tanveer &nbsp;·&nbsp; Built with HTML/CSS/JS &nbsp;·&nbsp; Deployed on Vercel</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
